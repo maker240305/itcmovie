@@ -1,0 +1,6 @@
+npm WARN config global `--global`, `--local` are deprecated. Use `--location=global` instead.
+[31merror when starting dev server:
+TypeError: crypto$2.getRandomValues is not a function
+    at resolveConfig (file:///C:/Users/john0/OneDrive/%EB%AC%B8%EC%84%9C/sideproject/movie/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:66671:16)
+    at async _createServer (file:///C:/Users/john0/OneDrive/%EB%AC%B8%EC%84%9C/sideproject/movie/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:63015:18)
+    at async CAC.<anonymous> (file:///C:/Users/john0/OneDrive/%EB%AC%B8%EC%84%9C/sideproject/movie/node_modules/vite/dist/node/cli.js:736:20)[39m
